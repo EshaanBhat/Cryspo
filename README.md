@@ -1,4 +1,5 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Cryspo
+Cryspo is a private project to learn more in depth about offline payments and nfc methods in android and ios devices based on latest react native framework. 
 
 # Getting Started
 
