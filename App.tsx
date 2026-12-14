@@ -16,7 +16,7 @@ function App() {
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <View>
+      <View style={{flex:1,justifyContent:'center',alignItems:'center'}}>
         <Text>This is cryspo repo</Text>
       </View>
     </SafeAreaProvider>
